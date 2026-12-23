@@ -1,0 +1,35 @@
+[gd_scene load_steps=9 format=3]
+
+[ext_resource type="Script" path="res://Scripts/Player.cs" id="1"]
+[ext_resource type="Texture2D" path="res://Art/idle.svg" id="2"]
+[ext_resource type="Texture2D" path="res://Art/walk1.svg" id="3"]
+[ext_resource type="Texture2D" path="res://Art/walk2.svg" id="4"]
+[ext_resource type="Texture2D" path="res://Art/up1.svg" id="5"]
+[ext_resource type="Texture2D" path="res://Art/up2.svg" id="6"]
+
+[sub_resource type="SpriteFrames" id="Frames"]
+animations = [{
+"frames": [{"duration":1.0,"texture":ExtResource("2")}],
+"loop": true, "name": &"idle", "speed": 5.0
+}, {
+"frames": [{"duration":1.0,"texture":ExtResource("3")},{"duration":1.0,"texture":ExtResource("4")}],
+"loop": true, "name": &"walk", "speed": 8.0
+}, {
+"frames": [{"duration":1.0,"texture":ExtResource("5")},{"duration":1.0,"texture":ExtResource("6")}],
+"loop": true, "name": &"up", "speed": 8.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="Capsule"]
+radius = 10.0
+height = 23.0
+
+[node name="Player" type="Area2D" groups=["player"]]
+collision_layer=2
+collision_mask=1
+
+script = ExtResource("1")
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("Frames")
+animation = &"idle"
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("Capsule")

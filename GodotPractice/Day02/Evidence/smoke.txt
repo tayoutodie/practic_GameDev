@@ -1,0 +1,25 @@
+Godot Engine v4.5.stable.mono.official.876b29033 - https://godotengine.org
+
+PASS: menu entry
+PASS: start button transitions to game
+PASS: initial health
+PASS: player moves and collides with wall tiles
+PASS: coin signal and score
+PASS: spike contact causes 20 damage
+PASS: invulnerability blocks rapid repeat damage
+PASS: acid causes 5 damage
+PASS: speed pickup activates timer
+PASS: health pickup restores 20 HP
+PASS: shield pickup
+PASS: power pickup
+PASS: shield absorbs damage before health
+PASS: patrol follows path
+PASS: standing enemy attack zone
+PASS: rigid crate moves with player impulse
+PASS: pool issues cached projectile
+PASS: projectile returns to pool
+PASS: pause signal pauses tree
+PASS: resume unpauses tree
+PASS: win transitions to result
+PASS: result records victory
+PASS: death transitions to defeat
