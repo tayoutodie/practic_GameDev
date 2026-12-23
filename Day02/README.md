@@ -38,14 +38,14 @@
 
 Godot 4.5.stable.mono, .NET SDK 8.0.428. Сборка C# без предупреждений и ошибок. Автоматический тест на реальном движке проверил меню, запуск, движение и стену TileMap, подбор монет, HP/щит/силу/ускорение, урон шипов и кислоты, неуязвимость, патруль, атаку стража, перемещение ящика, пул, паузу, победу и поражение. 23 проверки прошли. Linux release собран и запущен headless; Windows x86-64 release экспортирован, но не запускался на Windows. Реальное мобильное устройство не тестировалось.
 
-[Лог теста](../GodotPractice/Day02/Evidence/smoke.txt).
+[Лог теста](./Evidence/smoke.txt).
 
 [Задание](https://yaroslavrychikin-crypto.github.io/Practika-3k/day-02.html).
 
 Графический запуск на Linux (виртуальный X11-дисплей):
 
-![Главное меню](../GodotPractice/Day02/Evidence/menu.png)
+![Главное меню](./Evidence/menu.png)
 
-![Подземелье](../GodotPractice/Day02/Evidence/game.png)
+![Подземелье](./Evidence/game.png)
 
-**Исходные файлы проекта:** [папка проекта](../GodotPractice/Day02/). · [Все дни](../README.md).
+[Все дни](../README.md).

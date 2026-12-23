@@ -264,7 +264,7 @@ if __name__ == "__main__":
     cli.add_argument("--rojo", help="Path to Rojo executable; also build binary .rbxl")
     options = cli.parse_args()
     for d in (6,7):
-        name = ROOT / f"RobloxQuest-Day{d}.rbxlx"
+        name = ROOT.parent / f"Day{d:02d}" / f"RobloxQuest-Day{d}.rbxlx"
         Place().build(d).write(name, encoding="utf-8", xml_declaration=True)
         print(name.name)
         if options.rojo:

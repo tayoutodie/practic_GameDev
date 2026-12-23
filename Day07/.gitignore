@@ -1,0 +1,8 @@
+__pycache__/
+*.rbxl.lock
+*.rbxlx.lock
+*.rbxl.bak
+*.rbxlx.bak
+*.autosave
+.DS_Store
+Thumbs.db

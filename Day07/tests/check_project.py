@@ -18,7 +18,7 @@ def value(node, n):
     return node.find(f"Properties/*[@name='{n}']").text
 
 def check(day):
-    root = ET.parse(ROOT / f"RobloxQuest-Day{day}.rbxlx").getroot()
+    root = ET.parse(ROOT.parent / f"Day{day:02d}" / f"RobloxQuest-Day{day}.rbxlx").getroot()
     world = child(root, "Workspace")
     level = child(world, "Level")
     assert set(name(i) for i in level.findall("Item")) >= {"Platform1", "Platform2", "Platform3", "Stair1", "Stair2", "Stair3"}
@@ -35,7 +35,7 @@ def check(day):
     referents = {i.get("referent") for i in root.iter("Item")}
     assert len(referents) == len(list(root.iter("Item")))
     assert all(r.text in referents for r in root.iter("Ref"))
-    assert (ROOT / f"RobloxQuest-Day{day}.rbxl").read_bytes().startswith(b"<roblox!")
+    assert (ROOT.parent / f"Day{day:02d}" / f"RobloxQuest-Day{day}.rbxl").read_bytes().startswith(b"<roblox!")
     if day == 7:
         coins = child(world, "Coins")
         assert len(coins.findall("Item")) == 17

@@ -4,7 +4,7 @@
 
 **Core loop:** двигаться между ядрами → обходить стражей и их зоны обзора → собирать ядра → восстанавливать сигнал и открывать экран победы.
 
-![Фактический игровой кадр Godot, 960 × 640](../Day08Design/docs/gameplay.png)
+![Фактический игровой кадр Godot, 960 × 640](./docs/gameplay.png)
 
 ## Verb → challenge
 
@@ -58,9 +58,9 @@
 
 Интервал измерялся от начала операции до следующего кадра. Это не время GPU и не показатель FPS на компьютере с аппаратной видеокартой. Графический запуск и скриншот проверены. Измерения на физической видеокарте и субъективный плейтест человеком не выполнялись.
 
-Исходные логи: [smoke-test](../Day08Design/docs/smoke-test.txt), [headless benchmark](../Day08Design/docs/benchmark.txt), [windowed benchmark](../Day08Design/docs/benchmark-windowed.txt), [playtest](../Day08Design/docs/playtest.txt).
+Исходные логи: [smoke-test](./docs/smoke-test.txt), [headless benchmark](./docs/benchmark.txt), [windowed benchmark](./docs/benchmark-windowed.txt), [playtest](./docs/playtest.txt).
 
 
 [Материалы дня 8](https://yaroslavrychikin-crypto.github.io/Practika-3k/day-08.html).
 
-**Исходные файлы проекта:** [папка проекта](../Day08Design/). · [Все дни](../README.md).
+[Все дни](../README.md).

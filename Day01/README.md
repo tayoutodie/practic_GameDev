@@ -20,12 +20,12 @@ WASD / стрелки управляют движением. При столкн
 
 Использовались Godot 4.5.stable.mono и .NET SDK 8.0.428. Сборка C# завершилась без предупреждений и ошибок. Функциональный тест `Tests/smoke.gd` проверяет семь утверждений: перемещение, нормализацию диагонали, idle и up, столкновение, сигнал Hit и рестарт. Все семь проверок прошли. Выполнена Linux release-сборка и её запуск в режиме headless. Windows x64 release экспортирован, но не запускался на Windows.
 
-[Лог функциональной проверки](../GodotPractice/Day01/Evidence/smoke.txt).
+[Лог функциональной проверки](./Evidence/smoke.txt).
 
 Web-экспорт C# в Godot 4.5 не поддерживается ([официальное ограничение](https://docs.godotengine.org/en/4.5/tutorials/scripting/c_sharp/index.html)), поэтому домашнее задание с itch.io не выполнено.
 
 [Задание](https://yaroslavrychikin-crypto.github.io/Practika-3k/day-01.html).
 
-![Реальный запуск игры](../GodotPractice/Day01/Evidence/game.png)
+![Реальный запуск игры](./Evidence/game.png)
 
-**Исходные файлы проекта:** [папка проекта](../GodotPractice/Day01/). · [Все дни](../README.md).
+[Все дни](../README.md).
