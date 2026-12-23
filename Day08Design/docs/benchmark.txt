@@ -1,0 +1,6 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+96 effects/frame, 500 measured frames x 3; per-frame CPU operation time (ms)
+allocate/free: [0.29683, 0.28904, 0.299812] avg=0.29522733333333
+pool reuse:    [0.089384, 0.08569, 0.101366] avg=0.09214666666667
+change %: 68.7878945264779
