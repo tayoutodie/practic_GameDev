@@ -39,3 +39,6 @@ Web-экспорт C# в Godot 4.5 не поддерживается ([офиц�
 [Задание](https://yaroslavrychikin-crypto.github.io/Practika-3k/day-01.html).
 
 ![Реальный запуск игры](Evidence/game.png)
+
+
+[Общее оглавление практики — дни 1–8](../../README.md).

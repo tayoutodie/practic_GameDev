@@ -57,3 +57,6 @@ godot --headless --fixed-fps 60 --script res://Tests/smoke.gd
 ![Главное меню](Evidence/menu.png)
 
 ![Подземелье](Evidence/game.png)
+
+
+[Общее оглавление практики — дни 1–8](../../README.md).

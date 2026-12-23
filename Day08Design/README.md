@@ -83,3 +83,6 @@ godot --headless --path . --script tests/benchmark.gd
 5. Показать переходы состояния и сигнал HUD. Сравнить два маршрута.
 
 [Материалы дня 8](https://yaroslavrychikin-crypto.github.io/Practika-3k/day-08.html).
+
+
+[Общее оглавление практики — дни 1–8](../README.md).
