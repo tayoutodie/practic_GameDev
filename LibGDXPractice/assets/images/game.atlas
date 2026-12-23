@@ -1,0 +1,111 @@
+
+game.png
+size: 512, 256
+format: RGBA8888
+filter: Nearest, Nearest
+repeat: none
+cave
+  rotate: false
+  xy: 2, 106
+  size: 256, 144
+  orig: 256, 144
+  offset: 0, 0
+  index: -1
+coin
+  rotate: false
+  xy: 34, 46
+  size: 24, 24
+  orig: 24, 24
+  offset: 0, 0
+  index: -1
+edge
+  rotate: false
+  xy: 326, 246
+  size: 24, 4
+  orig: 24, 4
+  offset: 0, 0
+  index: -1
+enemy0
+  rotate: false
+  xy: 66, 78
+  size: 24, 24
+  orig: 24, 24
+  offset: 0, 0
+  index: -1
+enemy1
+  rotate: false
+  xy: 262, 162
+  size: 24, 24
+  orig: 24, 24
+  offset: 0, 0
+  index: -1
+hero_idle0
+  rotate: false
+  xy: 2, 74
+  size: 28, 28
+  orig: 28, 28
+  offset: 0, 0
+  index: -1
+hero_idle1
+  rotate: false
+  xy: 262, 222
+  size: 28, 28
+  orig: 28, 28
+  offset: 0, 0
+  index: -1
+hero_jump
+  rotate: false
+  xy: 2, 42
+  size: 28, 28
+  orig: 28, 28
+  offset: 0, 0
+  index: -1
+hero_run0
+  rotate: false
+  xy: 34, 74
+  size: 28, 28
+  orig: 28, 28
+  offset: 0, 0
+  index: -1
+hero_run1
+  rotate: false
+  xy: 262, 190
+  size: 28, 28
+  orig: 28, 28
+  offset: 0, 0
+  index: -1
+hero_run2
+  rotate: false
+  xy: 294, 222
+  size: 28, 28
+  orig: 28, 28
+  offset: 0, 0
+  index: -1
+hero_run3
+  rotate: false
+  xy: 2, 10
+  size: 28, 28
+  orig: 28, 28
+  offset: 0, 0
+  index: -1
+lamp
+  rotate: false
+  xy: 34, 30
+  size: 12, 12
+  orig: 12, 12
+  offset: 0, 0
+  index: -1
+spark
+  rotate: false
+  xy: 2, 2
+  size: 4, 4
+  orig: 4, 4
+  offset: 0, 0
+  index: -1
+tile
+  rotate: false
+  xy: 294, 194
+  size: 24, 24
+  orig: 24, 24
+  offset: 0, 0
+  index: -1
