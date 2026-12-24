@@ -2173,7 +2173,7 @@ ColorService.bind(ReplicatedStorage:WaitForChild("ChangeColor2"), workspace:Wait
 </ProtectedString>
       </Properties>
     </Item>
-    <Item class="Script" referent="RBX0000000000000000000000000000005e">
+    <Item class="Script" referent="RBX00000000000000000000000000000062">
       <Properties>
         <string name="Name">PlayerData</string>
         <bool name="Disabled">false</bool>
@@ -2282,7 +2282,7 @@ end)
 </ProtectedString>
       </Properties>
     </Item>
-    <Item class="Script" referent="RBX0000000000000000000000000000005f">
+    <Item class="Script" referent="RBX00000000000000000000000000000063">
       <Properties>
         <string name="Name">PickupService</string>
         <bool name="Disabled">false</bool>
@@ -2325,7 +2325,7 @@ coins.ChildAdded:Connect(attachCoin)
 </ProtectedString>
       </Properties>
     </Item>
-    <Item class="Script" referent="RBX00000000000000000000000000000060">
+    <Item class="Script" referent="RBX00000000000000000000000000000064">
       <Properties>
         <string name="Name">ShopServer</string>
         <bool name="Disabled">false</bool>
@@ -2376,7 +2376,7 @@ end)
 </ProtectedString>
       </Properties>
     </Item>
-    <Item class="Script" referent="RBX00000000000000000000000000000061">
+    <Item class="Script" referent="RBX00000000000000000000000000000065">
       <Properties>
         <string name="Name">NpcController</string>
         <bool name="Disabled">false</bool>
@@ -2465,7 +2465,7 @@ end
 </ProtectedString>
       </Properties>
     </Item>
-    <Item class="Script" referent="RBX00000000000000000000000000000062">
+    <Item class="Script" referent="RBX00000000000000000000000000000066">
       <Properties>
         <string name="Name">DashServer</string>
         <bool name="Disabled">false</bool>
@@ -2510,7 +2510,7 @@ end)
 </ProtectedString>
       </Properties>
     </Item>
-    <Item class="ModuleScript" referent="RBX00000000000000000000000000000063">
+    <Item class="ModuleScript" referent="RBX00000000000000000000000000000067">
       <Properties>
         <string name="Name">NetworkRules</string>
         <ProtectedString name="Source">-- Pure server-side validation, separately testable without Studio.
@@ -2572,7 +2572,7 @@ end)
 </ProtectedString>
         </Properties>
       </Item>
-      <Item class="LocalScript" referent="RBX00000000000000000000000000000064">
+      <Item class="LocalScript" referent="RBX00000000000000000000000000000068">
         <Properties>
           <string name="Name">HudClient</string>
           <bool name="Disabled">false</bool>
@@ -2594,7 +2594,7 @@ local function show(message)
     local id = toastId
     toast.Text = message
     toast.Visible = true
-    task.delay(2.5, function()
+    task.delay(1.7, function()
         if toastId == id then toast.Visible = false end
     end)
 end
@@ -2608,7 +2608,7 @@ local function refresh()
     top.CoinsLabel.Text = "Монеты: " .. coins.Value
     top.ScoreLabel.Text = "Счёт: " .. score.Value
     top.TimeLabel.Text = Config.formatTime(time.Value)
-    buy.Text = time.Value &gt; 0 and ("Улучшение (" .. Config.BUY_SPEED_COST .. ")") or "Время вышло"
+    buy.Text = time.Value &gt; 0 and ("Буст " .. Config.BUY_SPEED_COST) or "Время вышло"
     buy.Active = time.Value &gt; 0 and not pending
     buy.AutoButtonColor = time.Value &gt; 0 and not pending
 end
@@ -2645,7 +2645,7 @@ end)
 </ProtectedString>
         </Properties>
       </Item>
-      <Item class="LocalScript" referent="RBX00000000000000000000000000000065">
+      <Item class="LocalScript" referent="RBX00000000000000000000000000000069">
         <Properties>
           <string name="Name">DashClient</string>
           <bool name="Disabled">false</bool>
@@ -2694,19 +2694,19 @@ end)
         <Properties>
           <string name="Name">TopBar</string>
           <UDim2 name="Size">
-            <XS>0.9</XS>
+            <XS>0.92</XS>
             <XO>0</XO>
             <YS>0</YS>
-            <YO>52</YO>
+            <YO>34</YO>
           </UDim2>
           <UDim2 name="Position">
-            <XS>0.5</XS>
-            <XO>0</XO>
+            <XS>1</XS>
+            <XO>-12</XO>
             <YS>0</YS>
-            <YO>12</YO>
+            <YO>10</YO>
           </UDim2>
           <Vector2 name="AnchorPoint">
-            <X>0.5</X>
+            <X>1</X>
             <Y>0</Y>
           </Vector2>
           <Color3 name="BackgroundColor3">
@@ -2714,137 +2714,19 @@ end)
             <G>0.13333333333333333</G>
             <B>0.20392156862745098</B>
           </Color3>
-          <float name="BackgroundTransparency">0</float>
+          <float name="BackgroundTransparency">0.13</float>
           <int name="BorderSizePixel">0</int>
         </Properties>
-        <Item class="UICorner" referent="RBX0000000000000000000000000000004f">
+        <Item class="UISizeConstraint" referent="RBX0000000000000000000000000000004f">
           <Properties>
-            <string name="Name">Rounded</string>
-            <UDim name="CornerRadius">
-              <S>0</S>
-              <O>12</O>
-            </UDim>
+            <string name="Name">MaxSize</string>
+            <Vector2 name="MaxSize">
+              <X>326</X>
+              <Y>34</Y>
+            </Vector2>
           </Properties>
         </Item>
-        <Item class="TextLabel" referent="RBX00000000000000000000000000000050">
-          <Properties>
-            <string name="Name">CoinsLabel</string>
-            <UDim2 name="Size">
-              <XS>0.3333333333333333</XS>
-              <XO>-8</XO>
-              <YS>1</YS>
-              <YO>-10</YO>
-            </UDim2>
-            <UDim2 name="Position">
-              <XS>0.0</XS>
-              <XO>4</XO>
-              <YS>0</YS>
-              <YO>5</YO>
-            </UDim2>
-            <Color3 name="TextColor3">
-              <R>0.9098039215686274</R>
-              <G>0.9686274509803922</G>
-              <B>0.9686274509803922</B>
-            </Color3>
-            <string name="Text">Монеты: 0</string>
-            <bool name="TextScaled">true</bool>
-            <bool name="Visible">true</bool>
-            <int name="BorderSizePixel">0</int>
-            <token name="Font">18</token>
-            <float name="BackgroundTransparency">1</float>
-          </Properties>
-        </Item>
-        <Item class="TextLabel" referent="RBX00000000000000000000000000000051">
-          <Properties>
-            <string name="Name">ScoreLabel</string>
-            <UDim2 name="Size">
-              <XS>0.3333333333333333</XS>
-              <XO>-8</XO>
-              <YS>1</YS>
-              <YO>-10</YO>
-            </UDim2>
-            <UDim2 name="Position">
-              <XS>0.3333333333333333</XS>
-              <XO>4</XO>
-              <YS>0</YS>
-              <YO>5</YO>
-            </UDim2>
-            <Color3 name="TextColor3">
-              <R>0.9098039215686274</R>
-              <G>0.9686274509803922</G>
-              <B>0.9686274509803922</B>
-            </Color3>
-            <string name="Text">Счёт: 0</string>
-            <bool name="TextScaled">true</bool>
-            <bool name="Visible">true</bool>
-            <int name="BorderSizePixel">0</int>
-            <token name="Font">18</token>
-            <float name="BackgroundTransparency">1</float>
-          </Properties>
-        </Item>
-        <Item class="TextLabel" referent="RBX00000000000000000000000000000052">
-          <Properties>
-            <string name="Name">TimeLabel</string>
-            <UDim2 name="Size">
-              <XS>0.3333333333333333</XS>
-              <XO>-8</XO>
-              <YS>1</YS>
-              <YO>-10</YO>
-            </UDim2>
-            <UDim2 name="Position">
-              <XS>0.6666666666666666</XS>
-              <XO>4</XO>
-              <YS>0</YS>
-              <YO>5</YO>
-            </UDim2>
-            <Color3 name="TextColor3">
-              <R>0.9098039215686274</R>
-              <G>0.9686274509803922</G>
-              <B>0.9686274509803922</B>
-            </Color3>
-            <string name="Text">02:00</string>
-            <bool name="TextScaled">true</bool>
-            <bool name="Visible">true</bool>
-            <int name="BorderSizePixel">0</int>
-            <token name="Font">18</token>
-            <float name="BackgroundTransparency">1</float>
-          </Properties>
-        </Item>
-      </Item>
-      <Item class="TextLabel" referent="RBX00000000000000000000000000000053">
-        <Properties>
-          <string name="Name">Toast</string>
-          <UDim2 name="Size">
-            <XS>0.82</XS>
-            <XO>0</XO>
-            <YS>0</YS>
-            <YO>48</YO>
-          </UDim2>
-          <UDim2 name="Position">
-            <XS>0.09</XS>
-            <XO>0</XO>
-            <YS>0</YS>
-            <YO>76</YO>
-          </UDim2>
-          <Color3 name="TextColor3">
-            <R>1.0</R>
-            <G>0.9607843137254902</G>
-            <B>0.807843137254902</B>
-          </Color3>
-          <string name="Text" />
-          <bool name="TextScaled">true</bool>
-          <bool name="Visible">false</bool>
-          <int name="BorderSizePixel">0</int>
-          <token name="Font">18</token>
-          <float name="BackgroundTransparency">0</float>
-          <Color3 name="BackgroundColor3">
-            <R>0.1607843137254902</R>
-            <G>0.2627450980392157</G>
-            <B>0.32941176470588235</B>
-          </Color3>
-          <bool name="TextWrapped">true</bool>
-        </Properties>
-        <Item class="UICorner" referent="RBX00000000000000000000000000000054">
+        <Item class="UICorner" referent="RBX00000000000000000000000000000050">
           <Properties>
             <string name="Name">Rounded</string>
             <UDim name="CornerRadius">
@@ -2853,21 +2735,165 @@ end)
             </UDim>
           </Properties>
         </Item>
+        <Item class="TextLabel" referent="RBX00000000000000000000000000000051">
+          <Properties>
+            <string name="Name">CoinsLabel</string>
+            <UDim2 name="Size">
+              <XS>0.3333333333333333</XS>
+              <XO>-4</XO>
+              <YS>1</YS>
+              <YO>-6</YO>
+            </UDim2>
+            <UDim2 name="Position">
+              <XS>0.0</XS>
+              <XO>2</XO>
+              <YS>0</YS>
+              <YO>3</YO>
+            </UDim2>
+            <Color3 name="TextColor3">
+              <R>0.9098039215686274</R>
+              <G>0.9686274509803922</G>
+              <B>0.9686274509803922</B>
+            </Color3>
+            <string name="Text">Монеты: 0</string>
+            <bool name="TextScaled">false</bool>
+            <float name="TextSize">14</float>
+            <bool name="Visible">true</bool>
+            <int name="BorderSizePixel">0</int>
+            <token name="Font">18</token>
+            <float name="BackgroundTransparency">1</float>
+          </Properties>
+        </Item>
+        <Item class="TextLabel" referent="RBX00000000000000000000000000000052">
+          <Properties>
+            <string name="Name">ScoreLabel</string>
+            <UDim2 name="Size">
+              <XS>0.3333333333333333</XS>
+              <XO>-4</XO>
+              <YS>1</YS>
+              <YO>-6</YO>
+            </UDim2>
+            <UDim2 name="Position">
+              <XS>0.3333333333333333</XS>
+              <XO>2</XO>
+              <YS>0</YS>
+              <YO>3</YO>
+            </UDim2>
+            <Color3 name="TextColor3">
+              <R>0.9098039215686274</R>
+              <G>0.9686274509803922</G>
+              <B>0.9686274509803922</B>
+            </Color3>
+            <string name="Text">Счёт: 0</string>
+            <bool name="TextScaled">false</bool>
+            <float name="TextSize">14</float>
+            <bool name="Visible">true</bool>
+            <int name="BorderSizePixel">0</int>
+            <token name="Font">18</token>
+            <float name="BackgroundTransparency">1</float>
+          </Properties>
+        </Item>
+        <Item class="TextLabel" referent="RBX00000000000000000000000000000053">
+          <Properties>
+            <string name="Name">TimeLabel</string>
+            <UDim2 name="Size">
+              <XS>0.3333333333333333</XS>
+              <XO>-4</XO>
+              <YS>1</YS>
+              <YO>-6</YO>
+            </UDim2>
+            <UDim2 name="Position">
+              <XS>0.6666666666666666</XS>
+              <XO>2</XO>
+              <YS>0</YS>
+              <YO>3</YO>
+            </UDim2>
+            <Color3 name="TextColor3">
+              <R>0.9098039215686274</R>
+              <G>0.9686274509803922</G>
+              <B>0.9686274509803922</B>
+            </Color3>
+            <string name="Text">02:00</string>
+            <bool name="TextScaled">false</bool>
+            <float name="TextSize">14</float>
+            <bool name="Visible">true</bool>
+            <int name="BorderSizePixel">0</int>
+            <token name="Font">18</token>
+            <float name="BackgroundTransparency">1</float>
+          </Properties>
+        </Item>
       </Item>
-      <Item class="Frame" referent="RBX00000000000000000000000000000055">
+      <Item class="TextLabel" referent="RBX00000000000000000000000000000054">
+        <Properties>
+          <string name="Name">Toast</string>
+          <UDim2 name="Size">
+            <XS>0.86</XS>
+            <XO>0</XO>
+            <YS>0</YS>
+            <YO>38</YO>
+          </UDim2>
+          <UDim2 name="Position">
+            <XS>1</XS>
+            <XO>-12</XO>
+            <YS>0</YS>
+            <YO>50</YO>
+          </UDim2>
+          <Color3 name="TextColor3">
+            <R>1.0</R>
+            <G>0.9607843137254902</G>
+            <B>0.807843137254902</B>
+          </Color3>
+          <string name="Text" />
+          <bool name="TextScaled">false</bool>
+          <float name="TextSize">14</float>
+          <bool name="Visible">false</bool>
+          <int name="BorderSizePixel">0</int>
+          <token name="Font">18</token>
+          <float name="BackgroundTransparency">0.19</float>
+          <Color3 name="BackgroundColor3">
+            <R>0.1607843137254902</R>
+            <G>0.2627450980392157</G>
+            <B>0.32941176470588235</B>
+          </Color3>
+          <Vector2 name="AnchorPoint">
+            <X>1</X>
+            <Y>0</Y>
+          </Vector2>
+          <bool name="TextWrapped">true</bool>
+        </Properties>
+        <Item class="UICorner" referent="RBX00000000000000000000000000000055">
+          <Properties>
+            <string name="Name">Rounded</string>
+            <UDim name="CornerRadius">
+              <S>0</S>
+              <O>8</O>
+            </UDim>
+          </Properties>
+        </Item>
+        <Item class="UISizeConstraint" referent="RBX00000000000000000000000000000056">
+          <Properties>
+            <string name="Name">MaxSize</string>
+            <Vector2 name="MaxSize">
+              <X>300</X>
+              <Y>38</Y>
+            </Vector2>
+          </Properties>
+        </Item>
+      </Item>
+      <Item class="Frame" referent="RBX00000000000000000000000000000057">
         <Properties>
           <string name="Name">Controls</string>
           <UDim2 name="Size">
-            <XS>0.92</XS>
+            <XS>0.88</XS>
             <XO>0</XO>
             <YS>0</YS>
-            <YO>50</YO>
+            <YO>38</YO>
           </UDim2>
           <UDim2 name="Position">
             <XS>0.5</XS>
             <XO>0</XO>
             <YS>1</YS>
-            <YO>-132</YO>
+            <YO>-14</YO>
           </UDim2>
           <Vector2 name="AnchorPoint">
             <X>0.5</X>
@@ -2881,7 +2907,16 @@ end)
           <float name="BackgroundTransparency">1</float>
           <int name="BorderSizePixel">0</int>
         </Properties>
-        <Item class="TextButton" referent="RBX00000000000000000000000000000056">
+        <Item class="UISizeConstraint" referent="RBX00000000000000000000000000000058">
+          <Properties>
+            <string name="Name">MaxSize</string>
+            <Vector2 name="MaxSize">
+              <X>384</X>
+              <Y>38</Y>
+            </Vector2>
+          </Properties>
+        </Item>
+        <Item class="TextButton" referent="RBX00000000000000000000000000000059">
           <Properties>
             <string name="Name">Color1</string>
             <UDim2 name="Size">
@@ -2902,18 +2937,19 @@ end)
               <B>1.0</B>
             </Color3>
             <string name="Text">E · Блок 1</string>
-            <bool name="TextScaled">true</bool>
+            <bool name="TextScaled">false</bool>
+            <float name="TextSize">14</float>
             <bool name="Visible">true</bool>
             <int name="BorderSizePixel">0</int>
             <token name="Font">18</token>
-            <float name="BackgroundTransparency">0</float>
+            <float name="BackgroundTransparency">0.12</float>
             <Color3 name="BackgroundColor3">
               <R>0.14901960784313725</R>
               <G>0.44313725490196076</G>
               <B>0.5450980392156862</B>
             </Color3>
           </Properties>
-          <Item class="UICorner" referent="RBX00000000000000000000000000000057">
+          <Item class="UICorner" referent="RBX0000000000000000000000000000005a">
             <Properties>
               <string name="Name">Rounded</string>
               <UDim name="CornerRadius">
@@ -2923,7 +2959,7 @@ end)
             </Properties>
           </Item>
         </Item>
-        <Item class="TextButton" referent="RBX00000000000000000000000000000058">
+        <Item class="TextButton" referent="RBX0000000000000000000000000000005b">
           <Properties>
             <string name="Name">Color2</string>
             <UDim2 name="Size">
@@ -2944,18 +2980,19 @@ end)
               <B>1.0</B>
             </Color3>
             <string name="Text">Q · Блок 2</string>
-            <bool name="TextScaled">true</bool>
+            <bool name="TextScaled">false</bool>
+            <float name="TextSize">14</float>
             <bool name="Visible">true</bool>
             <int name="BorderSizePixel">0</int>
             <token name="Font">18</token>
-            <float name="BackgroundTransparency">0</float>
+            <float name="BackgroundTransparency">0.12</float>
             <Color3 name="BackgroundColor3">
               <R>0.403921568627451</R>
               <G>0.3333333333333333</G>
               <B>0.6588235294117647</B>
             </Color3>
           </Properties>
-          <Item class="UICorner" referent="RBX00000000000000000000000000000059">
+          <Item class="UICorner" referent="RBX0000000000000000000000000000005c">
             <Properties>
               <string name="Name">Rounded</string>
               <UDim name="CornerRadius">
@@ -2965,7 +3002,7 @@ end)
             </Properties>
           </Item>
         </Item>
-        <Item class="TextButton" referent="RBX0000000000000000000000000000005a">
+        <Item class="TextButton" referent="RBX0000000000000000000000000000005d">
           <Properties>
             <string name="Name">BuyUpgrade</string>
             <UDim2 name="Size">
@@ -2985,19 +3022,20 @@ end)
               <G>1.0</G>
               <B>1.0</B>
             </Color3>
-            <string name="Text">Улучшение (50)</string>
-            <bool name="TextScaled">true</bool>
+            <string name="Text">Буст 50</string>
+            <bool name="TextScaled">false</bool>
+            <float name="TextSize">14</float>
             <bool name="Visible">true</bool>
             <int name="BorderSizePixel">0</int>
             <token name="Font">18</token>
-            <float name="BackgroundTransparency">0</float>
+            <float name="BackgroundTransparency">0.12</float>
             <Color3 name="BackgroundColor3">
               <R>0.14901960784313725</R>
               <G>0.5450980392156862</G>
               <B>0.4392156862745098</B>
             </Color3>
           </Properties>
-          <Item class="UICorner" referent="RBX0000000000000000000000000000005b">
+          <Item class="UICorner" referent="RBX0000000000000000000000000000005e">
             <Properties>
               <string name="Name">Rounded</string>
               <UDim name="CornerRadius">
@@ -3008,45 +3046,59 @@ end)
           </Item>
         </Item>
       </Item>
-      <Item class="TextLabel" referent="RBX0000000000000000000000000000005c">
+      <Item class="TextLabel" referent="RBX0000000000000000000000000000005f">
         <Properties>
           <string name="Name">Hint</string>
           <UDim2 name="Size">
-            <XS>0.9</XS>
+            <XS>0.86</XS>
             <XO>0</XO>
             <YS>0</YS>
-            <YO>29</YO>
+            <YO>22</YO>
           </UDim2>
           <UDim2 name="Position">
-            <XS>0.05</XS>
+            <XS>0.5</XS>
             <XO>0</XO>
-            <YS>0</YS>
-            <YO>126</YO>
+            <YS>1</YS>
+            <YO>-58</YO>
           </UDim2>
           <Color3 name="TextColor3">
             <R>0.8627450980392157</R>
             <G>0.9137254901960784</G>
             <B>0.9607843137254902</B>
           </Color3>
-          <string name="Text">Shift — рывок • собирайте монеты и избегайте стража</string>
-          <bool name="TextScaled">true</bool>
+          <string name="Text">Shift — рывок  ·  Собирайте монеты</string>
+          <bool name="TextScaled">false</bool>
+          <float name="TextSize">13</float>
           <bool name="Visible">true</bool>
           <int name="BorderSizePixel">0</int>
           <token name="Font">18</token>
-          <float name="BackgroundTransparency">0</float>
+          <float name="BackgroundTransparency">0.3</float>
           <Color3 name="BackgroundColor3">
             <R>0.12941176470588237</R>
             <G>0.19215686274509805</G>
             <B>0.25882352941176473</B>
           </Color3>
+          <Vector2 name="AnchorPoint">
+            <X>0.5</X>
+            <Y>1</Y>
+          </Vector2>
         </Properties>
-        <Item class="UICorner" referent="RBX0000000000000000000000000000005d">
+        <Item class="UICorner" referent="RBX00000000000000000000000000000060">
           <Properties>
             <string name="Name">Rounded</string>
             <UDim name="CornerRadius">
               <S>0</S>
               <O>8</O>
             </UDim>
+          </Properties>
+        </Item>
+        <Item class="UISizeConstraint" referent="RBX00000000000000000000000000000061">
+          <Properties>
+            <string name="Name">MaxSize</string>
+            <Vector2 name="MaxSize">
+              <X>300</X>
+              <Y>22</Y>
+            </Vector2>
           </Properties>
         </Item>
       </Item>

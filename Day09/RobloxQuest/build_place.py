@@ -105,17 +105,18 @@ class Place:
         self.value(frame, "int", "BorderSizePixel", 0)
         return frame
 
-    def text(self, p, cls, name, text, size, pos, color, back, *, visible=True):
+    def text(self, p, cls, name, text, size, pos, color, back, *, visible=True, font_size=15, transparency=0.15):
         e = self.item(p, cls, name)
         self.udim2(e, "Size", *size)
         self.udim2(e, "Position", *pos)
         self.rgb(e, "TextColor3", color)
         self.value(e, "string", "Text", text)
-        self.value(e, "bool", "TextScaled", True)
+        self.value(e, "bool", "TextScaled", False)
+        self.value(e, "float", "TextSize", font_size)
         self.value(e, "bool", "Visible", visible)
         self.value(e, "int", "BorderSizePixel", 0)
         self.value(e, "token", "Font", 18)
-        self.value(e, "float", "BackgroundTransparency", 1 if back is None else 0)
+        self.value(e, "float", "BackgroundTransparency", 1 if back is None else transparency)
         if back:
             self.rgb(e, "BackgroundColor3", back)
             self.corner(e, 8)
@@ -158,26 +159,37 @@ class Place:
             self.cframe(m, "C0", offset_a)
             self.cframe(m, "C1", offset_b)
 
+    def limit_size(self, obj, width, height):
+        constraint = self.item(obj, "UISizeConstraint", "MaxSize")
+        self.vec2(constraint, "MaxSize", (width, height))
+
     def hud(self, gui):
         hud = self.item(gui, "ScreenGui", "HUD")
         self.value(hud, "bool", "ResetOnSpawn", False)
         self.value(hud, "bool", "Enabled", True)
-        top = self.frame(hud, "TopBar", (.9,0,0,52), (.5,0,0,12), (.5,0), (22,34,52))
-        self.corner(top, 12)
+        # Cap widths on desktop, fit smaller clients, and keep the view center free.
+        top = self.frame(hud, "TopBar", (.92,0,0,34), (1,-12,0,10), (1,0), (22,34,52), .13)
+        self.limit_size(top, 326, 34)
+        self.corner(top, 8)
         for i, (name, label) in enumerate([("CoinsLabel","Монеты: 0"),("ScoreLabel","Счёт: 0"),("TimeLabel","02:00")]):
-            self.text(top, "TextLabel", name, label, (1/3,-8,1,-10), (i/3,4,0,5), (232,247,247), None)
-        toast = self.text(hud, "TextLabel", "Toast", "", (.82,0,0,48), (.09,0,0,76),
-                          (255,245,206), (41,67,84), visible=False)
+            self.text(top, "TextLabel", name, label, (1/3,-4,1,-6), (i/3,2,0,3), (232,247,247), None, font_size=14)
+        toast = self.text(hud, "TextLabel", "Toast", "", (.86,0,0,38), (1,-12,0,50),
+                          (255,245,206), (41,67,84), visible=False, font_size=14, transparency=.19)
+        self.vec2(toast, "AnchorPoint", (1,0))
+        self.limit_size(toast, 300, 38)
         self.value(toast, "bool", "TextWrapped", True)
-        controls = self.frame(hud, "Controls", (.92,0,0,50), (.5,0,1,-132), (.5,1), (0,0,0), 1)
+        controls = self.frame(hud, "Controls", (.88,0,0,38), (.5,0,1,-14), (.5,1), (0,0,0), 1)
+        self.limit_size(controls, 384, 38)
         for i, (name, text, color) in enumerate([
             ("Color1","E · Блок 1", (38,113,139)), ("Color2","Q · Блок 2", (103,85,168)),
-            ("BuyUpgrade","Улучшение (50)", (38,139,112)),
+            ("BuyUpgrade","Буст 50", (38,139,112)),
         ]):
             self.text(controls, "TextButton", name, text, (1/3,-6,1,0), (i/3,3,0,0),
-                      (255,255,255), color)
-        self.text(hud, "TextLabel", "Hint", "Shift — рывок • собирайте монеты и избегайте стража",
-                  (.9,0,0,29), (.05,0,0,126), (220,233,245), (33,49,66))
+                      (255,255,255), color, font_size=14, transparency=.12)
+        hint = self.text(hud, "TextLabel", "Hint", "Shift — рывок  ·  Собирайте монеты",
+                  (.86,0,0,22), (.5,0,1,-58), (220,233,245), (33,49,66), font_size=13, transparency=.3)
+        self.vec2(hint, "AnchorPoint", (.5,1))
+        self.limit_size(hint, 300, 22)
 
     def build(self, day):
         world = self.item(self.root, "Workspace", "Workspace")

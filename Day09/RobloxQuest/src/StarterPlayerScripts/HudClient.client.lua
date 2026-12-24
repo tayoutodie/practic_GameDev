@@ -16,7 +16,7 @@ local function show(message)
     local id = toastId
     toast.Text = message
     toast.Visible = true
-    task.delay(2.5, function()
+    task.delay(1.7, function()
         if toastId == id then toast.Visible = false end
     end)
 end
@@ -30,7 +30,7 @@ local function refresh()
     top.CoinsLabel.Text = "Монеты: " .. coins.Value
     top.ScoreLabel.Text = "Счёт: " .. score.Value
     top.TimeLabel.Text = Config.formatTime(time.Value)
-    buy.Text = time.Value > 0 and ("Улучшение (" .. Config.BUY_SPEED_COST .. ")") or "Время вышло"
+    buy.Text = time.Value > 0 and ("Буст " .. Config.BUY_SPEED_COST) or "Время вышло"
     buy.Active = time.Value > 0 and not pending
     buy.AutoButtonColor = time.Value > 0 and not pending
 end
