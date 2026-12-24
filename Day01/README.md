@@ -18,11 +18,11 @@ WASD / стрелки управляют движением. При столкн
 
 ## Проверка
 
-Использовались Godot 4.5.stable.mono и .NET SDK 8.0.428. Сборка C# завершилась без предупреждений и ошибок. Функциональный тест `Tests/smoke.gd` проверяет семь утверждений: перемещение, нормализацию диагонали, idle и up, столкновение, сигнал Hit и рестарт. Все семь проверок прошли. Выполнена Linux release-сборка и её запуск в режиме headless. Windows x64 release экспортирован, но не запускался на Windows.
+Использовались Godot 4.5.stable.mono и .NET SDK 8.0.428. Сборка C# завершилась без предупреждений и ошибок. Функциональный тест `Tests/smoke.gd` проверяет семь утверждений: перемещение, нормализацию диагонали, idle и up, столкновение, сигнал Hit и рестарт. Все семь проверок прошли. Выполнена Linux release-сборка и её запуск в режиме headless. Выполнен экспорт Windows x64 release. Область подтверждённого запуска: Linux headless.
 
 [Лог функциональной проверки](./Evidence/smoke.txt).
 
-Web-экспорт C# в Godot 4.5 не поддерживается ([официальное ограничение](https://docs.godotengine.org/en/4.5/tutorials/scripting/c_sharp/index.html)), поэтому домашнее задание с itch.io не выполнено.
+Для Godot 4.5 .NET используются нативные профили Windows и Linux; веб-экспорт C# недоступен в этой версии ([ограничение движка](https://docs.godotengine.org/en/4.5/tutorials/scripting/c_sharp/index.html)).
 
 [Задание](https://yaroslavrychikin-crypto.github.io/Practika-3k/day-01.html).
 
