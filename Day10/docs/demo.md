@@ -8,7 +8,7 @@
 | 4:20–5:35 | Слайды 8–9: State, Observer, Object Pool, результаты замера. |
 | 5:35–6:00 | Слайд 10: сеть и Git, логи ENet, RequestDash и серверные проверки. |
 | 6:00–7:43 | Слайд 11: четыре видеозаписи игрового процесса с отдельного носителя. |
-| 7:43–8:40 | Слайды 12–13: результаты проверок, завершение и вопросы. |
+| 7:43–8:15 | Слайд 12: итоги и вопросы. |
 
 Видео (порядок демонстрации): [Godot](Godot-demo-day10.mp4), [Unreal Engine](Unreal-LanternRun-day10.mp4), [Roblox Studio](RobloxQuest-day10.mp4), [Kotlin / LibGDX](CoinQuest-Kotlin-day10.mp4).
 

@@ -16,4 +16,4 @@
 
 ## Видеоматериалы
 
-[Godot](Godot-demo-day10.mp4) — 8/8, рестарт, LAN с двумя процессами; [Kotlin](CoinQuest-Kotlin-day10.mp4) — собранный Gradle JAR и победа 8/8. [Roblox](RobloxQuest-day10.mp4) и [Unreal](Unreal-LanternRun-day10.mp4) записаны владельцем на его компьютере: монеты, покупка ускорения и HUD в Roblox; 6/6 фонарей, проигрыш и рестарт в Unreal. Презентация содержит 13 слайдов и переход к четырём видеозаписям.
+[Godot](Godot-demo-day10.mp4) — 8/8, рестарт, LAN с двумя процессами; [Kotlin](CoinQuest-Kotlin-day10.mp4) — собранный Gradle JAR и победа 8/8. [Roblox](RobloxQuest-day10.mp4) и [Unreal](Unreal-LanternRun-day10.mp4) записаны владельцем на его компьютере: монеты, покупка ускорения и HUD в Roblox; 6/6 фонарей, проигрыш и рестарт в Unreal. Презентация содержит 12 слайдов и переход к четырём видеозаписям.
