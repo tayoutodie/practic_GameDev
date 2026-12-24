@@ -36,4 +36,4 @@ for name in ("SPR_Coin","SPR_Crawler","S_Hit","S_Collect"):
 for key in ["UEnhancedInputComponent","CreateWidget","SpawnActor","NewObject","SetPlaneConstraintNormal","SetTimer","SpawnSystemAtLocation"]:
     assert key in code
 print(f"OK: project JSON, PNG CRC ({w}x{h}), {len(regions)} atlas regions, 2 WAVs, scripts syntax and asset paths.")
-print("Unreal compile/import/gameplay not tested.")
+print("Static source and asset validation complete. Runtime evidence is documented separately in the practice reports.")
