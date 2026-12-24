@@ -1,0 +1,8 @@
+# Keep historic Day01–Day08 assets untouched. New large source assets use LFS.
+Day09/Assets/** filter=lfs diff=lfs merge=lfs -text
+Day10/Assets/** filter=lfs diff=lfs merge=lfs -text
+*.gd text eol=lf
+*.lua text eol=lf
+*.kt text eol=lf
+*.rbxl binary
+*.pptx binary
