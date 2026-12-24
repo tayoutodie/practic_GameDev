@@ -1,0 +1,18 @@
+Godot Engine v4.8.stable.official
+OpenGL 4.5 Compatibility, Mesa llvmpipe
+Signal Runner: Movie Maker, 960x640 @ 30 FPS, real game scene with scripted input.
+WIN: 8/8, HP=2
+RESTART: score=0 hp=3
+412 frames, 13.733 seconds.
+
+Godot LAN: two graphical Godot processes, TCP display capture, ENet game networking.
+HOST ready
+JOIN 1443216477
+PULSE 1
+PULSE 1443216477
+PASS movement + two pulses peer=1
+LEAVE 1443216477
+PASS disconnect cleanup
+Client: PASS movement + two pulses peer=1443216477
+
+Combined video: H.264, 1280x720, 24 FPS, 534 frames, 22.25 seconds, silent. Verified decoded frames show gameplay, victory, two peers and disconnected client.
