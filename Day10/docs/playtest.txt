@@ -1,0 +1,6 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+Scripted trials; not a human playtest.
+Route A: { "seconds": 7.23, "cores": 8, "hp": 3, "turns": 16, "state": "WON", "speed": 230.0 }
+Route B: { "seconds": 7.85, "cores": 8, "hp": 3, "turns": 12, "state": "WON", "speed": 230.0 }
+Route A (only speed 200): { "seconds": 8.38, "cores": 8, "hp": 2, "turns": 16, "state": "WON", "speed": 200.0 }
