@@ -1,0 +1,11 @@
+local R = require('./src/ServerScriptService/NetworkRules')
+local last = {}
+assert(R.dash(last, 10, 0, true, true, true, 0))
+assert(not R.dash(last, 10, 0.1, true, true, true, 0))
+assert(R.dash(last, 20, 0.1, true, true, true, 0))
+assert(not R.dash(last, 10, 1, true, false, true, 0))
+assert(not R.dash(last, 10, 1, false, true, true, 0))
+assert(not R.dash(last, 10, 1, true, true, false, 0))
+assert(not R.dash(last, 10, 1, true, true, true, 1))
+assert(R.dash(last, 10, 1, true, true, true, 0))
+print('PASS: independent cooldowns, ground, alive, movement, forged arguments, repeat after 1 second')

@@ -1,0 +1,27 @@
+Auto-merging config.txt
+CONFLICT (content): Merge conflict in config.txt
+Automatic merge failed; fix conflicts and then commit the result.
+UU config.txt
+Updating 0299166..37e930c
+Fast-forward
+ config.txt | 2 +-
+ server.txt | 1 +
+ 2 files changed, 2 insertions(+), 1 deletion(-)
+ create mode 100644 server.txt
+.gitignore:1:build/	build/game.exe
+Updated Git hooks.
+Git LFS initialized.
+Tracking "*.bin"
+06dc6b6ff3 * dummy.bin
+Git LFS fsck OK
+* bf291a9 chore: configure LFS
+*   37e930c merge: resolve cooldown using server policy
+|\  
+| * 0299166 fix: adjust baseline cooldown
+* | 3fbf9ac feat: server validation
+* | 0b5649f feat: client dash interval
+|/  
+* 54a3a6d base: network settings
+Updated Git hooks.
+Git LFS initialized.
+PASS: merge, ignore, local LFS and clean clone

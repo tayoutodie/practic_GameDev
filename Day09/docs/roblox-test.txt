@@ -1,0 +1,1 @@
+PASS: independent cooldowns, ground, alive, movement, forged arguments, repeat after 1 second

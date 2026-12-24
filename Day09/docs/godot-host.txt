@@ -1,0 +1,9 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+HOST ready
+JOIN 866215499
+PULSE 1
+PULSE 866215499
+PASS movement + two pulses peer=1
+LEAVE 866215499
+PASS disconnect cleanup

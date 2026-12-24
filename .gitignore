@@ -1,0 +1,14 @@
+# Generated caches, IDE state and exports for all engines
+**/.godot/
+**/.gradle/
+**/.idea/
+**/.vs/
+**/build/
+**/Binaries/
+**/Intermediate/
+**/Saved/
+**/DerivedDataCache/
+**/__pycache__/
+*.log
+*.tmp
+.env
