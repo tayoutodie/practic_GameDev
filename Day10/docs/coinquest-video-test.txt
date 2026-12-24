@@ -1,0 +1,26 @@
+Gradle 8.12 / Temurin JDK 17.0.21.1 — :lwjgl3:jar
+> Task :core:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :core:processResources NO-SOURCE
+> Task :lwjgl3:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :lwjgl3:processResources
+> Task :core:compileKotlin
+> Task :core:compileJava NO-SOURCE
+> Task :core:classes UP-TO-DATE
+> Task :core:jar
+> Task :lwjgl3:compileKotlin
+> Task :lwjgl3:compileJava NO-SOURCE
+> Task :lwjgl3:classes
+> Task :lwjgl3:jar
+BUILD SUCCESSFUL in 1m 28s
+5 actionable tasks: 5 executed
+
+Standalone fat JAR, clean working directory, graphical software OpenGL:
+[Smoke] movement, collection, pause and jump passed; draw calls=1
+[Demo] x=10.434975, y=5.745556, stats=RunStats(coins=2, total=8, health=3)
+[Demo] x=20.139542, y=7.5441656, stats=RunStats(coins=4, total=8, health=2)
+[Demo] x=29.84833, y=10.044998, stats=RunStats(coins=6, total=8, health=1)
+[Demo] x=37.883312, y=9.275554, stats=RunStats(coins=7, total=8, health=1)
+[Demo] All coins collected via keyboard-equivalent input. RunStats(coins=8, total=8, health=1)
+[Demo] x=39.799995, y=6.7066674, stats=RunStats(coins=8, total=8, health=1)
+
+Video: H.264, 960 x 540, 16 seconds; checked actual gameplay and victory frames.
